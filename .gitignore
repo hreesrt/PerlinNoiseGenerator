@@ -1,4 +1,5 @@
-main.exe
-clear.bat
 abandoned
 .vscode
+.gitignore
+noise.pgm
+main.exe
